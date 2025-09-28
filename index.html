@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Title -->
+    <title>TAKA | Tapak Kita - Gaya Kita</title>
+    <!-- Link Style -->
+    <link rel="stylesheet" href="style/main-page.css">
+    <link rel="shortcut icon" href="taka-web-icon/sneakers.png" type="image/x-icon">
+    <!-- Link Library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/phosphor-icons@1.4.2/src/css/phosphor.css">
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dom-to-image/2.6.0/dom-to-image.min.js"></script>
+    <script src="https://unpkg.com/phosphor-icons"></script>
+</head>
+<body>
+    <!-- / === NAVBAR === / -->
+    <nav>
+        <section class="parent-nav">
+            <div class="content-nav">
+                <span>
+                    <h1>TAKA</h1>
+                    <ul class="nav-links">
+                        <li><a href="#home-taka">Home</a></li>
+                        <li><a href="#about-taka">About</a></li>
+                        <li><a href="#best-seller-taka">Product</a></li>
+                        <li><a href="#testimonial-taka">Testimonial</a></li>
+                        <li><a href="#contact-us-taka">Contact Us</a></li>
+                    </ul>
+                </span>
+                <span>
+                    <a href=""><i class="fa-solid fa-cart-shopping"></i></a>
+                    <div class="burger-menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </span>
+            </div>
+        </section>
+    </nav>
+    <button class="nav-toggle-btn">
+        <i class="fa fa-caret-down"></i>
+    </button>
+
+    <!-- / === ACCESSIBILITY === / -->
+    <section class="accessibility" aria-label="Accessibility menu">
+        <div class="accessibility-content">
+            <div class="toggle-btn" role="button" aria-expanded="false" aria-label="Open accessibility menu">
+                <i class='bx bxs-cog bx-spin'></i>
+            </div>
+
+            <span style="--i:1; --angle:-75deg;">
+                <a href="#" title="Home"><i class='bx bxs-home'></i></a>
+            </span>
+            <span style="--i:2; --angle:-25deg;">
+                <a href="#" title="Link"><i class='bx bx-link'></i></a>
+            </span>
+            <span style="--i:3; --angle:25deg;">
+                <a href="#" title="Fullscreen"><i class='bx bx-expand'></i></a>
+            </span>
+            <span style="--i:4; --angle:75deg;">
+                <a href="#" title="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+            </span>
+        </div>
+    </section>
+    <div class="overlay-accessibility"></div>
+
+    <!-- / === MAIN === / -->
+    <main>
+        <div class="section-glow1 glow-effect"></div>
+
+        <!-- / Hero Section / -->
+        <section class="hero rules-of-85" id="home-taka">
+            <div class="left" data-aos="fade-right" data-aos-duration="2000">
+                <p>Select your <span>Shoes Brand!</span></p>
+                <h1 id="shoe-title"></h1>
+                <p>Comfort in every step, style in every move</p>
+                <a href="#about-taka">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <span>Shop Now</span>
+                </a>
+            </div>
+
+            <div class="right">
+                <div class="swiper swiper-hero-section">
+                    <div class="swiper-wrapper" style="background: transparent;" id="hero-slides">
+                        <!-- slides by array -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="swiper-controls">
+                <div class="swiper-button-prev hero-prev">
+                    <i class="fa-solid fa-caret-up"></i>
+                </div>
+                <div class="swiper-pagination hero-pagination"></div>
+                <div class="swiper-button-next hero-next">
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+            </div>
+
+            <div class="rectangle-bottom-layer">
+                <p></p>
+            </div>
+        </section>
+
+        <div class="section-glow2 glow-effect"></div>
+
+        <!-- / About Us / -->
+        <section class="about" id="about-taka">
+            <div class="content rules-of-85">
+                <div class="left" data-aos="fade-down" data-aos-duration="2000">
+                    <div class="rect"></div>
+                    <section>
+                        <img src="images-shoes/images-shoes-hero-sect/aerostreet-boston.png" alt="">
+                    </section>
+                </div>
+                <div class="right" data-aos="fade-left" data-aos-duration="3000">
+                    <p class="sub-title">About Us</p>
+                    <h2 class="title-sect">TAPAK <span>KITA</span></h2>
+                    <section>
+                        <p>Taka (Tapak Kita) menghadirkan website yang menampilkan koleksi sepatu dari brand-brand lokal Indonesia.</p>
+                        <p>Melalui kerja sama dengan brand pilihan, kami ingin mendukung produk lokal agar lebih dikenal dan dicintai, sekaligus memberi pengalaman belanja online yang modern dan terpercaya.</p>
+                    </section>
+                    <a href="#brand-icon-taka">Explore More <i class="fa-solid fa-caret-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- / Brand Icons / -->
+        <section class="brand-icons" id="brand-icon-taka">
+            <div class="content rules-of-85">
+                <div class="top" data-aos="fade-down" data-aos-duration="1500">
+                    <p>Local Brands <span>We Feature</span></p>
+                    <div class="line"></div>
+                </div>
+                <div class="bottom">
+                    <img data-aos="fade-up" data-aos-duration="500" src="images-shoes/images-brand-icon/logo_aerostreet.png" alt="Aerostreet">
+                    <img data-aos="fade-up" data-aos-duration="1000" src="images-shoes/images-brand-icon/logo_geoff_max.png" alt="Geoff Max">
+                    <img data-aos="fade-up" data-aos-duration="1500" src="images-shoes/images-brand-icon/logo_patrobas.png" alt="Patrobas">
+                    <img data-aos="fade-up" data-aos-duration="2000" src="images-shoes/images-brand-icon/logo_johnson.png" alt="Johnson">
+                    <img data-aos="fade-up" data-aos-duration="2500" src="images-shoes/images-brand-icon/logo_compass.png" alt="Compass">
+                </div>
+            </div>
+        </section>
+
+        <div class="section-glow3 glow-effect"></div>
+
+        <!-- / Best Seller / -->
+        <section class="best-seller rules-of-85" id="best-seller-taka">
+            <div class="content rules-of-85">
+                <div class="left">
+                    <div class="top" data-aos="fade-right" data-aos-duration="1500">
+                        <p class="sub-title">Catalog</p>
+                        <h2 class="title-sect">BEST <span>SELLER</span></h2>
+                        <p class="paragraf">
+                            Taka menghadirkan sepatu best seller dari brand lokal pilihan untuk memberi koleksi favorit dengan pengalaman belanja yang modern dan terpercaya.
+                        </p>
+                    </div>
+                    <div class="bottom" data-aos="fade-right" data-aos-duration="2500">
+                        <p>Swipe to view more →</p>
+                        <div class="swiper swiper-best-seller">
+                            <div class="swiper-wrapper" id="bestSellerWrapper">
+                                <!-- slides by array -->
+                            </div>
+                            <div class="best-seller-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right" data-aos="fade-down" data-aos-duration="2500">
+                    <section>
+                        <img id="bestSellerImage" src="" alt="">
+                    </section>
+
+                    <div class="hover-layer">
+                        <div class="top-layer">
+                            <h3 id="hover_bestSellerRank">Top 1 Best Seller</h3>
+                            <div class="total-sell">20.000 pembeli merasa puas</div>
+                        </div>
+                        <div class="bottom-layer">
+                            <section>
+                                <span>
+                                    <i class="ph-bold ph-heart-straight"></i>
+                                    <i class="ph-bold ph-shopping-cart"></i>
+                                </span>
+                                <span>
+                                    <h4>Mulai dari:</h4>
+                                    <p class="best-new-price">Rp1.000.000</p>
+                                </span>
+                            </section>
+                            <section>
+                                <p class="best-brand-name">Aerostreet</p>
+                                <p class="best-brand-seri-name">Boston Tronton</p>
+                            </section>
+                        </div>
+                    </div>
+
+                    <div class="layer">
+                        <section class="star">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </section>
+                        <h3 id="bestSellerRank"></h3>
+                        <div class="line-best-seller"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-glow4 glow-effect"></div>
+
+        <!-- / = Big Double Content (Colorful & Colorful View Large) = / -->
+        <section class="big-double-content">
+            <!-- / Colorful Product / -->
+            <section class="color-product rules-of-85" id="colorful-taka">
+                <div class="top" data-aos="fade-down" data-aos-duration="2500">
+                    <h2 class="title-sect">Multiple <span>Colorways</span></h2>
+                    <p>Satu gaya, <span>berjuta pilihan warna!</span></p>
+                </div>
+                <div class="bottom" data-aos="fade-up" data-aos-duration="3000">
+                    <div class="swiper swiper-colorful">
+                        <div class="swiper-wrapper" id="colorful-slides">
+                            <div class="swiper-slide">
+                                <div class="inside-top">
+                                    <div class="left">
+                                        <!-- color rect -->
+                                    </div>
+                                    <div class="right">
+                                        <div class="rect-layer-1"></div>
+                                        <div class="rect-layer-2"></div>
+                                        <section>
+                                            <img id="shoe-img" src="" alt="shoes">
+                                        </section>
+                                    </div>
+                                </div>
+                                <div class="inside-bottom">
+                                    <p class="instruction">Click image to enlarge</p>
+                                    <p id="title">AEROSTREET</p>
+                                    <p id="seri-title">Boston</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-button-prev color-prev">
+                            <i class="fa-solid fa-caret-left"></i>
+                        </div>
+                        <div class="swiper-button-next color-next">
+                            <i class="fa-solid fa-caret-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- / (View Large) Colorful Product / -->
+            <section class="view-large-cp" id="vl-colorful-taka">
+                <div class="back-layer">
+                    <!-- img -->
+                    <img id="shoes-vl" src="" alt="">
+                </div>
+                <div class="front-layer">
+                    <div class="lay-1">
+                        <p id="brand-vl"></p>
+                        <h1 id="type-vl"></h1>
+                        <p id="desc-vl"></p>
+                        <button id="back-to-colorful-btn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#5A5A5A" d="m4 10l-.707.707L2.586 10l.707-.707zm17 8a1 1 0 1 1-2 0zM8.293 15.707l-5-5l1.414-1.414l5 5zm-5-6.414l5-5l1.414 1.414l-5 5zM4 9h10v2H4zm17 7v2h-2v-2zm-7-7a7 7 0 0 1 7 7h-2a5 5 0 0 0-5-5z"/></svg> Back</button>
+                    </div>
+                    <div class="lay-2">
+                        <section class="size">
+                            <p>Size:</p>
+                            <div class="size-picker">
+                                <p>35</p>
+                                <p>36</p>
+                                <p>37</p>
+                                <p>38</p>
+                                <p>39</p>
+                                <p>40</p>
+                                <p>41</p>
+                                <p>42</p>
+                            </div>
+                        </section>
+                        <section class="color">
+                            <p>Color:</p>
+                            <div class="color-picker">
+                            </div>
+                        </section>
+                    </div>
+                    <div class="lay-3">
+                        <p>Harga</p>
+                        <p id="price-number"></p>
+                    </div>
+                    <div class="lay-4">
+                        <section>
+                            <button id="like-vl-cp"><i class="fa-regular fa-heart"></i></button>
+                            <button id="cart-vl-cp">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512"><circle cx="176" cy="416" r="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="45"/><circle cx="400" cy="416" r="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="45"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="45" d="M48 80h64l48 272h256"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="45" d="M160 288h249.44a8 8 0 0 0 7.85-6.43l28.8-144a8 8 0 0 0-7.85-9.57H128"/></svg> Add to Cart
+                            </button>
+                        </section>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- / Discount Sale / -->
+        <section class="discount-sale" id="discount-taka">
+            <div class="trapezium-box"></div>
+            <div class="content rules-of-85">
+                <div class="left" data-aos="fade-right" data-aos-duration="2500">
+                    <section>
+                        <h3 class="day-discount">30</h3>
+                        <section>
+                            <p class="month-discount">Oktober</p>
+                            <p class="year-discount">2025</p>
+                        </section>
+                    </section>
+                    <section class="counter">
+                        <p class="countdown-day-discount"><span>02</span> Day</p>
+                        <p class="countdown-hour-discount"><span>12</span> Hour</p>
+                        <p class="countdown-minute-discount"><span>22</span> Minute</p>
+                        <p class="countdown-second-discount"><span>22</span> Second</p>
+                    </section>
+                </div>
+                <div class="right" data-aos="fade-left" data-aos-duration="2500">
+                    <h3>Flash Sale Hingga 75%</h3>
+                    <p>Hanya 1 Hari! Dapatkan sepatu lokal favoritmu di TAKA dengan harga jauh lebih murah!</p>
+                    <a href=""><span>View More</span><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-glow5 glow-effect"></div>
+
+        <!-- / All Catalog / -->
+        <section class="all-catalog rules-of-85" id="all-catalog-taka">
+            <div class="top" data-aos="fade-up" data-aos-duration="2500">
+                <p class="sub-title">All Catalog</p>
+                <h2 class="title-sect">Every Step <span>Covered</span></h2>
+            </div>
+            <div class="parent-line" data-aos="fade-up" data-aos-duration="2500">
+                <div class="line"></div>
+            </div>
+            <div class="bottom" data-aos="fade-up" data-aos-duration="2500">
+                <div class="swiper all-catalog-slides">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <!-- slides by array -->
+                        </div>
+                    </div>
+                    <!-- popup -->
+                    <div class="popup-overlay" id="popup-overlay">
+                        <span class="close-popup" id="close-popup"><i class="fa-solid fa-down-left-and-up-right-to-center"></i></span>
+                        <div class="popup-content">
+                            <img id="popup-image" src="" alt="Shoes Fullscreen">
+                        </div>
+                    </div>
+                    <!-- scroll bar -->
+                    <div class="group-scrollbar">
+                        <div class="swiper-scrollbar catalog-scrollbar"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- / Exclusive Collab / -->
+        <section class="exclusive-collab" id="exclusive-collab-taka">
+            <div class="pattern-layer">
+                <div class="top" data-aos="fade-down" data-aos-duration="2500">
+                    <p class="sub-title">Collaboration</p>
+                    <h2 class="title-sect">Exclusive <span>Collab</span></h2>
+                    <section class="selector-wrapper">
+                        <button id="prev-selector"><i class="fa-solid fa-chevron-left"></i></button>
+                        <p class="selection">Aerostreet x Harry Potter</p>
+                        <button id="next-selector"><i class="fa-solid fa-chevron-right"></i></button>
+                    </section>
+                </div>
+                <div class="bottom rules-of-85 flex-grid">
+                    <!--  -->
+                    <div class="item" data-aos="fade-up" data-aos-duration="1000">
+                        <div class="back-decor-icon"></div>
+                        <span><img class="collab-icon-collab" src="" alt="Collab Icon"></span>
+                        <img class="primary-img-collab" src="" alt="">
+                        <div class="overlay">
+                            <i class="fa-solid fa-chevron-up"></i>
+                            <p>Click to view</p>
+                        </div>
+                        <div class="content-text">
+                            <img class="brand-icon-collab" src="" alt="Brand Icon">
+                            <h3 class="name-of-product-collab"><span></span></h3>
+                            <p class="desc-of-product-collab"></p>
+                            <div class="actions">
+                                <button class="btn-back-collab"><i class="fa-solid fa-angle-left"></i></button>
+                                <button class="btn-heart-collab"><i class="ph-bold ph-heart-straight"></i></button>
+                                <section>
+                                    <button class="btn-with-text">
+                                        <i class="ph-bold ph-shopping-cart"></i>
+                                        <span></span>
+                                    </button>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                    <div class="item" data-aos="fade-up" data-aos-duration="1500">
+                        <div class="back-decor-icon"></div>
+                        <span><img class="collab-icon-collab" src="" alt="Collab Icon"></span>
+                        <img class="primary-img-collab" src="" alt="">
+                        <div class="overlay">
+                            <i class="fa-solid fa-chevron-up"></i>
+                            <p>Click to view</p>
+                        </div>
+                        <div class="content-text">
+                            <img class="brand-icon-collab" src="" alt="Brand Icon">
+                            <h3 class="name-of-product-collab"><span></span></h3>
+                            <p class="desc-of-product-collab"></p>
+                            <div class="actions">
+                                <button class="btn-back-collab"><i class="fa-solid fa-angle-left"></i></button>
+                                <button class="btn-heart-collab"><i class="ph-bold ph-heart-straight"></i></button>
+                                <section>
+                                    <button class="btn-with-text">
+                                        <i class="ph-bold ph-shopping-cart"></i>
+                                        <span></span>
+                                    </button>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                    <div class="item" data-aos="fade-up" data-aos-duration="2000">
+                        <div class="back-decor-icon"></div>
+                        <span><img class="collab-icon-collab" src="" alt="Collab Icon"></span>
+                        <img class="primary-img-collab" src="" alt="">
+                        <div class="overlay">
+                            <i class="fa-solid fa-chevron-up"></i>
+                            <p>Click to view</p>
+                        </div>
+                        <div class="content-text">
+                            <img class="brand-icon-collab" src="" alt="Brand Icon">
+                            <h3 class="name-of-product-collab"><span></span></h3>
+                            <p class="desc-of-product-collab"></p>
+                            <div class="actions">
+                                <button class="btn-back-collab"><i class="fa-solid fa-angle-left"></i></button>
+                                <button class="btn-heart-collab"><i class="ph-bold ph-heart-straight"></i></button>
+                                <section>
+                                    <button class="btn-with-text">
+                                        <i class="ph-bold ph-shopping-cart"></i>
+                                        <span></span>
+                                    </button>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                    <div class="item" data-aos="fade-up" data-aos-duration="2500">
+                        <div class="back-decor-icon"></div>
+                        <span><img class="collab-icon-collab" src="" alt="Collab Icon"></span>
+                        <img class="primary-img-collab" src="" alt="">
+                        <div class="overlay">
+                            <i class="fa-solid fa-chevron-up"></i>
+                            <p>Click to view</p>
+                        </div>
+                        <div class="content-text">
+                            <img class="brand-icon-collab" src="" alt="Brand Icon">
+                            <h3 class="name-of-product-collab"><span></span></h3>
+                            <p class="desc-of-product-collab"></p>
+                            <div class="actions">
+                                <button class="btn-back-collab"><i class="fa-solid fa-angle-left"></i></button>
+                                <button class="btn-heart-collab"><i class="ph-bold ph-heart-straight"></i></button>
+                                <section>
+                                    <button class="btn-with-text">
+                                        <i class="ph-bold ph-shopping-cart"></i>
+                                        <span></span>
+                                    </button>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                    <!--  -->
+                </div>
+            </div>
+        </section>
+
+        <div class="section-glow6 glow-effect"></div>
+
+        <!-- / Testimonial / -->
+        <section class="testimonial" id="testimonial-taka">
+            <div class="content rules-of-85">
+                <div class="top" data-aos="fade-up" data-aos-duration="1000">
+                    <p class="sub-title">Testimonial</p>
+                    <h2 class="title-sect">Customer <span>Testimonial</span></h2>
+                    <p class="desc">Cerita nyata dari pengalaman pelanggan kami!</p>
+                </div>
+                <div class="center">
+                    <div class="testimonial-slider swiper">
+                        <div class="swiper-wrapper">
+                            <!-- slides by array -->
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom" data-aos="fade-up" data-aos-duration="1500">
+                    <i class="fa-solid fa-caret-up"></i>
+                    <h3 class="customer-name"></h3>
+                    <p class="customer-roles"></p>
+                    <i class="fa-solid fa-quote-left"></i>
+                    <section>
+                        <button id="prev-say"><i class="fa-solid fa-chevron-left"></i></button>
+                        <p class="customer-say"></p>
+                        <button id="next-say"><i class="fa-solid fa-chevron-right"></i></button>
+                    </section>
+                    <div class="custom-pagination"></div>
+                </div>
+            </div>
+            <div class="circle-back-decor"></div>
+        </section>
+
+        <!-- / Random Gallery / -->
+        <section class="random-gallery" id="random-gallery-taka">
+            <div class="pattern-layer">
+                <div class="content rules-of-85">
+                    <div class="rand-gallery-slider swiper" data-aos="fade-left" data-aos-duration="2500">
+                        <div class="swiper-wrapper" id="rand-gallery-wrapper">
+                            <!--  -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- / Contact Us / -->
+        <section class="contact-us" id="contact-us-taka">
+            <div class="top" data-aos="fade-down" data-aos-duration="1500">
+                <p class="sub-title">Contact Us</p>
+                <h2 class="title-sect">How To <span>Get Us</span></h2>
+            </div>
+            <div class="bottom rules-of-85">
+                <section class="left" data-aos="fade-right" data-aos-duration="2000">
+                    <div class="top-content">
+                        <h3>Get in Touch</h3>
+                        <p>Hadir di sisimu, kapan pun kamu perlu.</p>
+                    </div>
+                    <div class="center-content">
+                        <section>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Jl. Pulau Timor No.24, Banyuning Barat, Buleleng, Bali</p>
+                            </div>
+                        </section>
+                        <section>
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>0800-0000-0000</p>
+                            </div>
+                        </section>
+                        <section>
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>tokotaka@gmail.com</p>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="bottom-content">
+                        <section class="left-bottom">
+                            <h4>Follow Us</h4>
+                            <p>Ikuti sosial media kami.</p>
+                        </section>
+                        <section class="right-bottom">
+                            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram"></i></a>
+                            <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                        </section>
+                    </div>
+                </section>
+                <div class="rect-message"></div>
+                <section class="right" data-aos="fade-left" data-aos-duration="2000">
+                    <h3>Drop a Message</h3>
+                    <p>Sampaikan pesan atau pertanyaanmu di sini.</p>
+                    <div class="form">
+                        <section>
+                            <input type="text" placeholder="Name">
+                            <input type="number" placeholder="Phone Number">
+                        </section>
+                        <input type="email" placeholder="Email">
+                        <section class="area">
+                            <textarea name="message" id="message" placeholder="Message"></textarea>
+                        </section>
+                    </div>
+                    <button class="send-message-btn">Send Message</button>
+                </section>
+            </div>
+        </section>
+
+        <div class="section-glow7 glow-effect"></div>
+
+        <!-- / Location / -->
+        <section class="location rules-of-85" data-aos="fade-up" data-aos-duration="2000">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4721.916397410827!2d115.0966777175847!3d-8.119891889573122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1909952a40001%3A0x227189e90abda0c!2sSMK%20TI%20Bali%20Global%20Singaraja!5e0!3m2!1sid!2sid!4v1758222273576!5m2!1sid!2sid" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <!-- = -->
+    </main>
+
+    <!-- / === FOOTER === / -->
+    <footer data-aos="fade-up" data-aos-duration="1500">
+        <div class="wrapper rules-of-85">
+            <div class="footer-widget" data-aos="fade-right" data-aos-duration="2000">
+                <a href="#"><h1>TAKA</h1></a>
+                <p class="desc">Setiap tapak membawa gaya, setiap gaya membawa kita lebih dekat ke dunia.</p>
+                <ul class="socials">
+                    <li><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget" data-aos="fade-left" data-aos-duration="2000">
+                <h6>Quick Link</h6>
+                <ul class="links">
+                    <li><a href="#home-taka">Home</a></li>
+                    <li><a href="#about-taka">About</a></li>
+                    <li><a href="#best-seller-taka">Product</a></li>
+                    <li><a href="#testimonial-taka">Testimonial</a></li>
+                    <li><a href="#contact-us-taka">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-widget" data-aos="fade-left" data-aos-duration="2000">
+            <h6>Help &amp; Support</h6>
+            <ul class="links">
+                <li><a href="#">Support Center</a></li>
+                <li><a href="#">Live Chat</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+            </div>
+        </div>
+
+        <div class="copyright-wrapper" data-aos="fade-up" data-aos-duration="2000">
+            <p>@TECHTOPIA 2025</p>
+            <p>Tapak Kita, Gaya Kita | All Right Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- / Go Up / -->
+    <button id="goUpBtn" title="Go to top"><i class="fa-solid fa-caret-up"></i></button>
+
+    <!-- = Library = -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- = Manual Script = -->
+    <script src="script/general-script.js"></script>
+    <script src="script/navbar.js"></script>
+    <script src="script/hero-sect-script.js"></script>
+    <script src="script/colorful-sect-script.js"></script>
+    <script src="script/discount-sect-script.js"></script>
+    <script src="script/best-seller-sect-script.js"></script>
+    <script src="script/all-catalog-sect-script.js"></script>
+    <script src="script/exclusive-collab-sect-script.js"></script>
+    <script src="script/testimonial-sect-script.js"></script>
+    <script src="script/random-gallery-sect-script.js"></script>
+    <!-- = Script = -->
+    <script>
+        AOS.init();
+    </script>
+    <!--BOT SCRIPT-->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/68cf97f764b9ae19220bcdb8/1j5lej8nj';
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+
+</body>
+</html>
